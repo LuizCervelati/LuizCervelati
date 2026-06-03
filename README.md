@@ -17,7 +17,7 @@
 
 ## Sobre mim
 
-- 🎓 Desenvolvedor focado em **backend** com Java + Spring Boot e **sistemas web** com PHP
+- 🎓 Desenvolvedor focado em **backend** / estudando Java + Spring Boot e **sistemas web** com PHP
 - 🏥 Autor do **Gestor de Contas** — sistema de gestão hospitalar (TCC)
 - 🐳 Estudando **Docker** e arquitetura de microsserviços
 - 🚀 Sempre buscando aprender e construir projetos que resolvam problemas reais
