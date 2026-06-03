@@ -8,9 +8,6 @@
   <a href="https://www.linkedin.com/in/luiz-roberto-cervelati-junior-9a6a7421b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://project-cervelati-creations.lovable.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
   <a href="mailto:cervelatijunior@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
